@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  📄 <a href="./assets/papers/VoxMel_Technical_Report.pdf">技術レポート</a> &nbsp;|&nbsp;
+  📄 <a href="https://arxiv.org/abs/2611.20254">技術レポート</a> &nbsp;|&nbsp;
   🌐 <a href="https://voxdance.github.io/voxmel-demo">プロジェクトページ</a> &nbsp;|&nbsp;
   💻 <a href="https://github.com/VoxDance-Lab/VoxMel">GitHub</a> &nbsp;|&nbsp;
   🤗 <a href="https://huggingface.co/VoxDance-Lab/">Hugging Face</a>
